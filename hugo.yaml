@@ -1,0 +1,30 @@
+baseURL: "https://shahyash10.github.io/"
+locale: "en-us"
+title: "Yash Shah"
+theme: "PaperMod"
+
+enableRobotsTXT: true
+
+params:
+  env: "production"
+  description: "Yash Shah's personal website"
+  defaultTheme: "auto"
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  mainSections:
+    - "posts"
+
+  profileMode:
+    enabled: false
+    title: "Yash Shah"
+    subtitle: "Work in Progress"
+
+menu:
+  main:
+    - identifier: "about"
+      name: "About Me"
+      url: "/about/"
+      weight: 10
